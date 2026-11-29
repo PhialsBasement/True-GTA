@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <TitleID>
+    <ID>PPSA38500</ID>
+  </TitleID>
+  <Metadata Title="Grand Theft Auto VI" Name="Max Criminal Profile" Note="Sets your criminal profile to Professional. Community CheatRunner cheat, unchanged." Author="ChawalAndDeigh" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x0936a600" Value="83f8010f8595010000813d8da5e201030003000f8585010000488b159016d7044885d20f8475010000807a30030f856b010000488b4a204885c90f845e0100008b891c02000081f9ef4924ae740c81f987b672e40f85440100004883ec40488904244889542408488d3da2c87405e8dd6909f7488b7c2408483b3d3116d7040f8505010000488b05b44c3b034885c00f84f50000004883b840010000000f84e700000083b848010000000f84da0000004883b850010000000f84cc00000048833dba27d804000f84be000000e82f7d6df84885c00f84b000000083b848010000030f84a30000004889442410488b054d4c3b03488b8040010000c5fa104024488b05e226d8044885c0747f8b784081c7c0741540e8f7c1affac5f97ec148894c243881e10000807f81f90000807f745a488b542410c5f82e8244010000764be8ec7e6df883f8077541488b542408483b155b15d7047533488b4424108b48f848894c2430488d442430488944241848c74424200000000048c744242800000000488d7c2418e8c635d4fd488d3d7fc77405e86a6809f7488b04244883c44083f8020f95c0e9edb752fb" />
+      <Line Type="bytes" Address="0x04895f90" Value="e96b46ad0490" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Low-Good Ending" Note="If Mendez was killed, the finale always takes the low-good branch: Jason runs, Lucia is arrested and takes Danica's deal. If Mendez was spared, his deal plays as usual." Author="PhialsBasement" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x0936b500" Value="e905000000e91d000000837f10007c0c488b470848c70001000000c3554889e55350e99f64d4fd837f10007c1f488b078b003dac5b7e2574073d54afe52f750c488b470848c70005000000c3554889e55350e9ff61d4fd" />
+      <Line Type="bytes" Address="0x070b19c0" Value="e93b9b2b0290" />
+      <Line Type="bytes" Address="0x070b1750" Value="e9b09d2b0290" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="No Weapon Spread" Note="Your shots go where the reticle points, at any bloom. Other characters keep their spread." Author="PhialsBasement" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x0936b400" Value="e90a000000e936000000e94a0000004889f84883e0f0483b059308d704751653c60519bbd10401e809000000c6050dbbd104005bc3554889e54157e9a68678f9803df9bad104017505c5f857c0c3554889e54157e9bd9e78f9803de0bad104017505c5f857c0c3554889e54157e964a078f9" />
+      <Line Type="bytes" Address="0x02af3ae0" Value="e91b79870690" />
+      <Line Type="bytes" Address="0x02af5310" Value="e9f060870690" />
+      <Line Type="bytes" Address="0x02af54d0" Value="e9355f870690" />
+    </PatchList>
+  </Metadata>
+</Patch>
