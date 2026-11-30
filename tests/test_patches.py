@@ -60,9 +60,14 @@ def test_hooks_jump_into_their_own_cave():
     for name, _, _, _, lines in GROUPS:
         group_caves = caves(lines)
         for addr, stock, new in lines:
-            if not any(stock) or new[0] != 0xE9:
+            if not any(stock):
                 continue
-            target = addr + 5 + struct.unpack("<i", new[1:5])[0]
+            if new[0] == 0xE9:                       # jmp rel32
+                target = addr + 5 + struct.unpack("<i", new[1:5])[0]
+            elif new[:2] == b"\x0f\x84":             # jz rel32
+                target = addr + 6 + struct.unpack("<i", new[2:6])[0]
+            else:
+                continue
             assert any(c <= target < c + len(code) for c, code in group_caves), "%s: hook 0x%x" % (name, addr)
 
 

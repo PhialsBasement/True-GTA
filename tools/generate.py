@@ -32,6 +32,24 @@ def jmp_over(at, target, length):
     return b"\xe9" + struct.pack("<i", target - (at + 5)) + b"\x90" * (length - 5)
 
 
+def jz_to(at, target):
+    """jz rel32 (6 bytes) from `at` to `target`."""
+    return b"\x0f\x84" + struct.pack("<i", target - (at + 6))
+
+
+def tracker_patch():
+    """No Advanced Trackers: the cave, two prologue hooks and two hooks in the vehicle HUD
+    reader (its jz to the advanced-tracker branch, and its 7-byte flag test)."""
+    cave, prologue = 0x8F6B5F0, bytes.fromhex("554889e54157")
+    add_item, get_item, reader_jz, reader_branch, flag_test = 0x805C550, 0x6DB7E20, 0x2202590, 0x2202BD5, 0x2202573
+    code = assemble("no_advanced_tracker.asm")
+    return [(cave, bytes(len(code)), code),
+            (add_item, prologue, jmp_over(add_item, cave + 0, 6)),
+            (get_item, prologue, jmp_over(get_item, cave + 5, 6)),
+            (reader_jz, jz_to(reader_jz, reader_branch), jz_to(reader_jz, cave + 10)),
+            (flag_test, bytes.fromhex("80bd10ffffff00"), jmp_over(flag_test, cave + 15, 7))]
+
+
 def cave_patch(cave, asm_name, prologue, hooks):
     """The cave (stock bytes: zeros) and one jmp per hook into its entry slot (cave + offset)."""
     code = assemble(asm_name)
@@ -63,6 +81,10 @@ def patches():
          "Your shots go where the reticle points, at any bloom. Other characters keep their spread.",
          cave_patch(0x8F6B400, "no_spread.asm", bytes.fromhex("554889e54157"),
                     [(0x26F3AE0, 0), (0x26F5310, 5), (0x26F54D0, 10)])),
+        ("No Advanced Trackers", 1, "PhialsBasement",
+         "Advanced, alarm, military and aircraft trackers are never fitted and are taken off any "
+         "vehicle you use, so they stop pinging. Basic trackers stay.",
+         tracker_patch()),
     ]
 
 

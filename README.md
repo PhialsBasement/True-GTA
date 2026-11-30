@@ -17,6 +17,9 @@ True-GTA patch touches the same game code.
   good" way, whatever your relationship and temperament: Jason runs, Lucia is arrested and takes
   Danica's deal, and the epilogue follows that path. If you spared Mendez, his deal plays as
   usual. Turn it on before you start the final mission.
+- **No Advanced Trackers** (on by default): advanced, alarm, military and aircraft trackers are
+  never fitted to vehicles, and any vehicle you use that has one gets it taken off, so it stops
+  pinging. Basic trackers stay.
 - **No Weapon Spread** (off by default): your shots go where the reticle points, however long
   you hold the trigger. Other characters keep their spread.
 
@@ -63,6 +66,7 @@ then send the payload again.
 Max Criminal Profile=1
 Low-Good Ending=1
 No Weapon Spread=0
+No Advanced Trackers=1
 ```
 
 The payload only writes where the game still has its original code. If another mod changed
