@@ -24,6 +24,12 @@
       <Line Type="bytes" Address="0x02af54d0" Value="e9355f870690" />
     </PatchList>
   </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Story Tools" Note="The character you play always has the key cloner, slim jim, dye pack jammer, tracker jammer, cut-off tool and snap gun: any of them missing is added within a few seconds, for Jason and for Lucia." Author="PhialsBasement" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x0936b700" Value="ff055ab8d104f70550b8d104ff000000757e53415441554883ec10488b058e05d7044885c074608bb89c000000e82e48b7f84885c074504c8b60184d85e474474983bc249801000000743cbb41897180e846000000bb51c7a3b1e83c000000bb67d94286e832000000bb765b1b31e828000000bb5a128545e81e000000bb606691eee8140000004883c410415d415c5b554889e54157e99b0fb4fd4155498dbc249001000089dee8e4924cf785c07522488d7c2410498bb4249801000089dab90100000041b8c80394bc4531c9e80e0a79fa415dc3" />
+      <Line Type="bytes" Address="0x06eac730" Value="e9cbef4b0290" />
+    </PatchList>
+  </Metadata>
   <Metadata Title="Grand Theft Auto VI" Name="No Advanced Trackers" Note="Advanced, alarm, military and aircraft trackers are never fitted and are taken off any vehicle you use, so they stop pinging. Basic trackers stay." Author="PhialsBasement" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0x0936b5f0" Value="e90f000000e93a000000e9b1000000e97e0000004885f674208b461c3d5fa2d8bc74133d1cf74721740c3d3eddfd6c74053deceb9d497501c3554889e54157e9220f0fff837f10007c3d534889fbe834000000488b43084885c074298b0881f95fa2d8bc741681f91cf74721740e81f93eddfd6c740681f9eceb9d49750748c700000000005bc3554889e54157e9a4c7e4fd3d5fa2d8bc74133d1cf74721740c3d3eddfd6c74053deceb9d49741280bd10ffffff000f84fd7129f9e9d06e29f95152565741504151415241535050488b8540ffffff8bb89c000000e8801473f74885c0740d4889c78b342431d2e89e97ddf95858415b415a415941585f5e5a5931c0e9a74a29f9" />

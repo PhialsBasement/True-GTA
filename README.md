@@ -17,6 +17,9 @@ True-GTA patch touches the same game code.
   good" way, whatever your relationship and temperament: Jason runs, Lucia is arrested and takes
   Danica's deal, and the epilogue follows that path. If you spared Mendez, his deal plays as
   usual. Turn it on before you start the final mission.
+- **Story Tools** (on by default): the character you play always has the story tools: key
+  cloner, slim jim, dye pack jammer, tracker jammer, cut-off tool and snap gun. Any that are
+  missing are added within a few seconds, for Jason and for Lucia.
 - **No Advanced Trackers** (on by default): advanced, alarm, military and aircraft trackers are
   never fitted to vehicles, and any vehicle you use that has one gets it taken off, so it stops
   pinging. Basic trackers stay.
@@ -66,6 +69,7 @@ then send the payload again.
 Max Criminal Profile=1
 Low-Good Ending=1
 No Weapon Spread=0
+Story Tools=1
 No Advanced Trackers=1
 ```
 

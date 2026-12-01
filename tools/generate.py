@@ -81,6 +81,11 @@ def patches():
          "Your shots go where the reticle points, at any bloom. Other characters keep their spread.",
          cave_patch(0x8F6B400, "no_spread.asm", bytes.fromhex("554889e54157"),
                     [(0x26F3AE0, 0), (0x26F5310, 5), (0x26F54D0, 10)])),
+        ("Story Tools", 1, "PhialsBasement",
+         "The character you play always has the key cloner, slim jim, dye pack jammer, tracker "
+         "jammer, cut-off tool and snap gun: any of them missing is added within a few seconds, "
+         "for Jason and for Lucia.",
+         cave_patch(0x8F6B700, "story_tools.asm", bytes.fromhex("554889e54157"), [(0x6AAC730, 0)])),
         ("No Advanced Trackers", 1, "PhialsBasement",
          "Advanced, alarm, military and aircraft trackers are never fitted and are taken off any "
          "vehicle you use, so they stop pinging. Basic trackers stay.",
